@@ -4,7 +4,7 @@ permalink: /eliminar-cuenta
 
 # Eliminación de cuenta y datos de Nuvora
 
-**Última actualización: 7 de octubre de 2026**
+**Última actualización: 19 de diciembre de 2026**
 
 Esta página explica cómo los usuarios de **Nuvora: Finanzas y Negocio** pueden solicitar la eliminación de su cuenta y de los datos asociados.
 
@@ -21,6 +21,8 @@ Envía la solicitud desde el correo electrónico asociado a tu cuenta de Nuvora,
 En el mensaje indica claramente que deseas **eliminar tu cuenta de Nuvora y los datos asociados**.
 
 Si la versión instalada de Nuvora ofrece una opción de eliminación de cuenta dentro de la aplicación, también puedes utilizar esa función.
+
+Según la versión, la opción puede abrir esta página para enviar una solicitud o iniciar la eliminación directa tras confirmar y volver a iniciar sesión. Abrir la página por sí solo no envía la solicitud. Para retirar catálogos públicos y archivos asociados, inclúyelos en el correo para que podamos comprobar su eliminación.
 
 ## Qué datos se eliminan
 
@@ -43,6 +45,8 @@ Si también deseas retirar un catálogo público, fotografías de productos, log
 Nuvora puede conservar durante el tiempo estrictamente necesario información que deba mantenerse por motivos de seguridad, prevención del fraude, resolución de disputas, cumplimiento de obligaciones legales o registros técnicos legítimos. Los proveedores externos utilizados por Nuvora también pueden conservar determinados registros conforme a sus propias políticas y obligaciones legales.
 
 Los datos de compras realizadas mediante Google Play son procesados principalmente por Google. La eliminación de una cuenta de Nuvora no implica la eliminación de los registros que Google deba conservar relacionados con una transacción.
+
+**Eliminar tu cuenta o desinstalar Nuvora no cancela una suscripción de Google Play.** Para detener futuras renovaciones, abre Google Play → perfil → Pagos y suscripciones → Suscripciones y cancélala allí.
 
 ## Eliminación de datos sin eliminar la cuenta
 

@@ -4,7 +4,7 @@ permalink: /privacidad
 
 # Política de Privacidad de Nuvora
 
-**Última actualización: 29 de octubre de 2026**
+**Última actualización: 19 de diciembre de 2026**
 
 Nuvora ("la aplicación") es una herramienta de finanzas personales, multimoneda, organización del hogar, planificación, productividad y gestión para emprendimientos. Esta política explica qué información puede utilizar Nuvora, para qué se utiliza, cuándo puede transmitirse a servicios externos, cómo funciona el tratamiento asociado a Nuvi y qué controles tiene el usuario.
 
@@ -193,6 +193,10 @@ Las compras, suscripciones o productos Premium ofrecidos a través de Google Pla
 
 Para evitar fraude y aplicar correctamente límites, pruebas y beneficios, Nuvora puede verificar del lado del servidor información como UID, producto adquirido, estado de compra, vigencia, prueba activa o derecho vitalicio. Estos metadatos pueden procesarse mediante infraestructura de Cloudflare y las bases de datos utilizadas por Nuvora para Premium y Nuvi.
 
+La verificación puede incluir el identificador del producto, el identificador de pedido, el token de compra de Google Play, su estado y fechas de vigencia. Estos datos se utilizan para comprobar la compra, asociarla a la cuenta, reconocer los derechos, restaurarlos y gestionar cancelaciones, reembolsos y prevención de fraude; no incluyen el número completo de tu tarjeta.
+
+Según la oferta disponible, Premium puede contratarse como suscripción mensual o anual renovable automáticamente, o como un producto vitalicio de pago único. El precio, moneda, impuestos aplicables y condiciones efectivos se muestran en Google Play antes de confirmar. Puedes gestionar o cancelar una suscripción en Google Play; eliminar tu cuenta de Nuvora o desinstalar la aplicación no cancela automáticamente la suscripción. La información comercial se detalla en los [Términos de uso](/terminos).
+
 ### Compras y funciones Premium asistidas por Nuvi
 
 Nuvi puede informar al usuario sobre funciones disponibles en Nuvora, explicar diferencias entre modalidades Gratis y Premium o dirigir al usuario hacia los flujos correspondientes de la aplicación.
@@ -272,7 +276,7 @@ Los datos sincronizados pueden conservarse mientras exista la cuenta y sean nece
 
 Los metadatos operativos de servicios como Nuvi, Premium, seguridad, diagnóstico o prevención de fraude pueden conservarse durante el tiempo necesario para prestar y proteger el servicio, resolver incidencias o cumplir obligaciones aplicables. Cuando una solicitud válida de eliminación de cuenta abarque datos asociados bajo control de Nuvora, esos datos deben incluirse en el proceso de eliminación salvo que exista una razón legítima para conservar una parte concreta.
 
-Nuvora ofrece una ruta dentro de la aplicación para solicitar la eliminación de la Cuenta Nuvora y sus datos asociados. También existe un recurso web externo:
+Nuvora ofrece una ruta dentro de la aplicación para solicitar la eliminación de la Cuenta Nuvora y sus datos asociados. Algunas versiones también ofrecen una opción de eliminación directa; esta puede requerir volver a iniciar sesión. La solicitud y la retirada de catálogos, archivos y otros datos vinculados pueden requerir una gestión adicional. También existe un recurso web externo:
 
 **https://nuvora-ve.github.io/eliminar-cuenta.html**
 
@@ -281,6 +285,8 @@ La eliminación de una cuenta pretende eliminar los datos asociados bajo control
 Los catálogos o archivos que hayan sido publicados pueden requerir eliminación de sus copias públicas o medios asociados. Si necesitas asistencia para retirar información publicada, puedes contactar a Nuvora.
 
 La eliminación de una Cuenta Nuvora no elimina automáticamente registros que Google deba conservar sobre compras realizadas mediante Google Play.
+
+Eliminar la cuenta o desinstalar Nuvora no cancela una suscripción activa. Para evitar renovaciones futuras, cancélala por separado desde Google Play. Si solicitas la retirada de un catálogo o archivo publicado, indica los enlaces necesarios para localizarlo.
 
 ### Eliminación efectiva de la Cuenta Nuvora
 
@@ -344,5 +350,7 @@ Nuvora no declara ni solicita intencionalmente acceso a categorías de datos o p
 **Sitio oficial:** https://www.nuvorave.com  
 **Política pública:** https://nuvora-ve.github.io/privacidad  
 **Eliminación de cuenta:** https://nuvora-ve.github.io/eliminar-cuenta.html
+
+**Términos de uso:** https://nuvora-ve.github.io/terminos
 
 La versión pública enlazada desde Google Play debe mantenerse coherente con esta política y con las declaraciones de **Seguridad de los datos** de Play Console.
